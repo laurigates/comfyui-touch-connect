@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.19](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.18...comfyui-touch-connect-v0.1.19) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.1 ([#74](https://github.com/laurigates/comfyui-touch-connect/issues/74)) ([507afd3](https://github.com/laurigates/comfyui-touch-connect/commit/507afd323c99e10593aca7409f9e838ba7cc70fe))
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#73](https://github.com/laurigates/comfyui-touch-connect/issues/73)) ([ad20f71](https://github.com/laurigates/comfyui-touch-connect/commit/ad20f715d406350e5183e9dea55083c8e91130c3))
+
 ## [0.1.18](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.17...comfyui-touch-connect-v0.1.18) (2026-11-26)
 
 
