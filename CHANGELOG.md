@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.20](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.19...comfyui-touch-connect-v0.1.20) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#76](https://github.com/laurigates/comfyui-touch-connect/issues/76)) ([226d680](https://github.com/laurigates/comfyui-touch-connect/commit/226d680abcdc5616bb7cebbe3c81f529fbfef18f))
+
 ## [0.1.19](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.18...comfyui-touch-connect-v0.1.19) (2026-11-30)
 
 
