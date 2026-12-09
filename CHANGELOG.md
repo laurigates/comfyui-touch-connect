@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.21](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.20...comfyui-touch-connect-v0.1.21) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#80](https://github.com/laurigates/comfyui-touch-connect/issues/80)) ([9fb86cc](https://github.com/laurigates/comfyui-touch-connect/commit/9fb86cc3709c19fdc115c0614be4bfca21f77506))
+
 ## [0.1.20](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.19...comfyui-touch-connect-v0.1.20) (2026-12-05)
 
 
