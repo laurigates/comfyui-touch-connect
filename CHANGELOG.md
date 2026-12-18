@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.22](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.21...comfyui-touch-connect-v0.1.22) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.2 ([#79](https://github.com/laurigates/comfyui-touch-connect/issues/79)) ([713ba40](https://github.com/laurigates/comfyui-touch-connect/commit/713ba4011ce3987451cc92207bec4f8441dffe56))
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#83](https://github.com/laurigates/comfyui-touch-connect/issues/83)) ([2187e90](https://github.com/laurigates/comfyui-touch-connect/commit/2187e90c397def7a0d6f22d61f3b5d520f2c8c00))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#78](https://github.com/laurigates/comfyui-touch-connect/issues/78)) ([0f5186c](https://github.com/laurigates/comfyui-touch-connect/commit/0f5186c647ef2f79f39b92d609e02b8b2f2a229c))
+
 ## [0.1.21](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.20...comfyui-touch-connect-v0.1.21) (2026-12-09)
 
 
