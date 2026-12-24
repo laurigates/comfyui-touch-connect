@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.23](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.22...comfyui-touch-connect-v0.1.23) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#86](https://github.com/laurigates/comfyui-touch-connect/issues/86)) ([4c3626e](https://github.com/laurigates/comfyui-touch-connect/commit/4c3626eef20d27dfbb27ea59aae9c5950554f09d))
+
 ## [0.1.22](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.21...comfyui-touch-connect-v0.1.22) (2026-12-18)
 
 
