@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.24](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.23...comfyui-touch-connect-v0.1.24) (2026-12-24)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#65](https://github.com/laurigates/comfyui-touch-connect/issues/65)) ([10f7bea](https://github.com/laurigates/comfyui-touch-connect/commit/10f7beaa87317265d42b0c96b891b98875563d78))
+* **renovate:** keep runtime dependencies on a lower bound ([fcbba0c](https://github.com/laurigates/comfyui-touch-connect/commit/fcbba0cc242e369255d36f374bec0bd6927a1829))
+
 ## [0.1.23](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.22...comfyui-touch-connect-v0.1.23) (2026-12-23)
 
 
