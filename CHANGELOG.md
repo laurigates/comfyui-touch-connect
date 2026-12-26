@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.25](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.24...comfyui-touch-connect-v0.1.25) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.66.0 ([#87](https://github.com/laurigates/comfyui-touch-connect/issues/87)) ([4cb6056](https://github.com/laurigates/comfyui-touch-connect/commit/4cb6056f418bf0f220c5308fd02fcf02dc68a327))
+
 ## [0.1.24](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.23...comfyui-touch-connect-v0.1.24) (2026-12-24)
 
 
