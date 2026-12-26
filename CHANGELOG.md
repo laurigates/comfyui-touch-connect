@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.26](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.25...comfyui-touch-connect-v0.1.26) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#93](https://github.com/laurigates/comfyui-touch-connect/issues/93)) ([585adfd](https://github.com/laurigates/comfyui-touch-connect/commit/585adfd435b96eea983959c394c862b759b78d88))
+
 ## [0.1.25](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.24...comfyui-touch-connect-v0.1.25) (2026-12-25)
 
 
