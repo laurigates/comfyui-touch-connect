@@ -98,7 +98,7 @@ in `.venv` as of issue #23.
 | `tsconfig.json` | TypeScript config — strict, `tsc --noEmit` type gate, `/scripts/app.js` paths shim. |
 | `knip.json` | Dead-code / unused-dependency check config. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `version` are the fields you touch; `[tool.comfy] includes = ["web/dist"]`. |
-| `.github/workflows/` | `ci.yml` (ruff/biome/typecheck+build/pytest/vitest/gitleaks), `publish.yml` (build then auto-publish on version bump), `release-please.yml`. |
+| `.github/workflows/` | `ci.yml` (ruff/biome/typecheck+build/pytest/vitest/gitleaks), `publish.yml` (build then publish when a GitHub release is published), `release-please.yml`. |
 | `tests/` | pytest backend suite (loader stub). `tests/js/` Vitest suite for the pure helpers in `src/index.ts`. |
 | `package.json` | Dev toolchain — `bun build`, `tsc`, Vitest, Biome, knip. |
 | `vitest.config.js` | Vitest configuration (Node env; aliases `/scripts/app.js` to the mock; imports `src/index.ts`). |
@@ -166,7 +166,8 @@ curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8188/extensions/comfyu
 
 ## Releases
 
-Bump `version` in `pyproject.toml` and push to `main` →
+Merge the release-please PR (it sets `version`) → the published GitHub
+release triggers `publish.yml` →
 `Comfy-Org/publish-node-action` publishes to the Comfy Registry. Requires
 the `REGISTRY_ACCESS_TOKEN` repo secret. Use conventional commits;
 release-please maintains `CHANGELOG.md` and the version bump PR.
