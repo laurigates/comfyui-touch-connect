@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.27](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.26...comfyui-touch-connect-v0.1.27) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#60](https://github.com/laurigates/comfyui-touch-connect/issues/60)) ([676b49f](https://github.com/laurigates/comfyui-touch-connect/commit/676b49f9351baada7183681b6fb36824a9d61180))
+
 ## [0.1.26](https://github.com/laurigates/comfyui-touch-connect/compare/comfyui-touch-connect-v0.1.25...comfyui-touch-connect-v0.1.26) (2026-12-26)
 
 
